@@ -13,7 +13,7 @@
   <Category>Productivity: Status:Stable</Category>
   <WebUI>http://[IP]:8090</WebUI>
   <TemplateURL/>
-  <Icon>https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_1505148164/confluence.png</Icon>
+  <Icon>https://raw.githubusercontent.com/maschhoff/docker/master/images/my-confluence-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

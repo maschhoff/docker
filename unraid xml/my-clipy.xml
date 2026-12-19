@@ -15,7 +15,7 @@ Runs on port 4321 if you use a bridge mode map this port to any of your choice</
   <Category>Tools: Status:Beta</Category>
   <WebUI></WebUI>
   <TemplateURL/>
-  <Icon>https://uxwing.com/wp-content/themes/uxwing/download/file-and-folder-type/copy-link-icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/maschhoff/docker/master/images/my-clipy-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
