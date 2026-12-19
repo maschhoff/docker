@@ -21,7 +21,7 @@ NOTE: Please download the icecast.xml and void.mp3 from https://github.com/masch
  <Category>Other: MediaServer:Music Status:Stable</Category>
  <WebUI>http://[IP]:[PORT:8000]/</WebUI>
  <TemplateURL/>
- <Icon>https://rockhost.com/wp-content/uploads/2018/11/icecast-server-hosting-cdn.jpg</Icon>
+ <Icon>https://raw.githubusercontent.com/maschhoff/docker/master/images/my-icecast-icon.jpg</Icon>
  <ExtraParams/>
  <PostArgs/>
  <CPUset/>

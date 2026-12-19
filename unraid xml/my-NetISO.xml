@@ -14,7 +14,7 @@ https://consolemods.org/wiki/Xbox_360:Playing_Games_over_Network_(NetISO)</Overv
   <Category>GameServers:</Category>
   <WebUI/>
   <TemplateURL>https://github.com/maschhoff/docker/blob/master/unraid%20xml/my-netiso.xml</TemplateURL>
-  <Icon>https://logoeps.com/wp-content/uploads/2013/06/xbox-360-games-vector-logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/maschhoff/docker/master/images/my-netiso-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
